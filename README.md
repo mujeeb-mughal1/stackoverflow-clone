@@ -41,7 +41,7 @@ A Stack Overflow-inspired Q&A platform built with **Next.js** and **Appwrite**. 
     ```bash
     npm run dev
 
-##Extending the Project
+## Extending the Project
 
 You can expand this application by:
 
